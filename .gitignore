@@ -1,0 +1,19 @@
+# Entorno virtual
+venv/
+.venv/
+
+# Credenciales de Supabase
+.streamlit/secrets.toml
+.env
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Configuracion de Visual Studio Code
+.vscode/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db  
