@@ -1,7 +1,18 @@
+# ============================================
+# EVALUACION N°3 - PROGRAMACION AVANZADA
+# Alumno: Lucas Pino Belloni
+# Curso: I CRIM Sistemas de Armas
+# Fecha: 26 de noviembre de 2026
+# Librerias: Streamlit y Pandas
+# Modulo: Panel de control administrador
+# ============================================
+
 import streamlit as st
 import pandas as pd
 
 from servicios.gestion_tda import mostrar_gestion_tda
+
+from servicios.gestion_prioridad import mostrar_cola_prioridad
 
 from database.consultas import (
     obtener_ordenes,
@@ -58,7 +69,10 @@ def mostrar_vista_administrador():
     if not ordenes:
 
         st.warning("No existen órdenes registradas.")
+
         mostrar_gestion_tda(ordenes)
+        mostrar_cola_prioridad(ordenes)
+
         return
 
     # Crear DataFrame de ordenes
@@ -350,4 +364,13 @@ def mostrar_vista_administrador():
     # GESTION DE TIPOS DE DATOS ABSTRACTOS
     # =====================================
 
+    # Listas, pilas, colas, arboles y grafos.
+    # Busqueda secuencial y ordenamiento.
     mostrar_gestion_tda(ordenes)
+
+    # =====================================
+    # COLA CON PRIORIDAD
+    # =====================================
+
+    # Priorizar ordenes segun su perdida economica.
+    mostrar_cola_prioridad(ordenes)

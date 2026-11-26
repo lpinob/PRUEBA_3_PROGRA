@@ -1,3 +1,23 @@
+# ============================================
+# EVALUACION N°3 - PROGRAMACION AVANZADA
+# ============================================
+# Alumno: Lucas Pino Belloni
+# Curso: I CRIM Sistemas de Armas
+# Profesor: Dr. Carlos Santibañez Rodriguez
+# Fecha: 26 de noviembre de 2026
+#
+# Proyecto: Sistema de gestion de menus,
+# costos y mermas.
+#
+# Librerias utilizadas:
+# streamlit, supabase, pandas, math,
+# collections, json, heapq, tempfile y os.
+#
+# Objetivo:
+# Automatizar el calculo de ingredientes,
+# costos, mermas y precios de venta mediante
+# una aplicacion conectada a Supabase.
+# ============================================
 import streamlit as st
 from servicios.autenticacion import (
     login,
